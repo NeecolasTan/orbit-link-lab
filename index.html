@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>OrbitLab • Satellite link simulator</title>
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <header>
+      <strong><i data-lucide="orbit"></i>OrbitLab</strong
+      ><label class="preset"
+        ><i data-lucide="layers"></i
+        ><select aria-label="Scenario" id="preset"></select
+      ></label>
+      <div class="push"></div>
+      <button id="guide"><i data-lucide="book-open"></i>Guide</button
+      ><button id="import"><i data-lucide="upload"></i>Import</button
+      ><button id="export"><i data-lucide="download"></i>Export</button
+      ><button class="accent" id="share">
+        <i data-lucide="link-2"></i>Share
+      </button>
+    </header>
+    <main>
+      <section class="stage">
+        <div
+          id="space"
+          aria-label="Earth and satellite constellation. Drag to rotate and scroll to zoom."
+        ></div>
+        <div class="overlay">
+          <h2><i data-lucide="globe"></i>Orbital view</h2>
+          <span id="status"></span>
+        </div>
+        <div class="tools">
+          <button id="plus" aria-label="Zoom in">+</button
+          ><button id="minus" aria-label="Zoom out">−</button
+          ><button id="home" aria-label="Reset camera">
+            <i data-lucide="scan"></i>
+          </button>
+        </div>
+        <div class="legend">
+          <span>Satellite</span><span>Ground station</span><span>Orbit</span>
+        </div>
+        <div class="playback">
+          <button id="reset" aria-label="Restart">
+            <i data-lucide="rotate-ccw"></i></button
+          ><button class="accent" id="play"></button
+          ><select id="speed" aria-label="Playback rate"></select
+          ><b id="clock"></b
+          ><input
+            aria-label="Elapsed seconds"
+            type="range"
+            id="time"
+            min="0"
+            max="7200"
+            value="0"
+          /><small>02:00:00</small>
+        </div>
+      </section>
+      <section class="settings">
+        <h2>
+          <i data-lucide="sliders-horizontal"></i>Configuration<button
+            id="defaults"
+            title="Restore preset"
+            aria-label="Restore preset"
+          >
+            <i data-lucide="rotate-ccw"></i>
+          </button>
+        </h2>
+        <nav></nav>
+        <div id="fields"></div>
+        <div class="diag">
+          <h2>
+            <i data-lucide="radio"></i>Link diagnostics<button
+              id="details"
+              aria-label="Link budget details"
+            >
+              <i data-lucide="book-open"></i></button
+            ><select id="sat" aria-label="Tracked satellite"></select>
+          </h2>
+          <div id="metrics"></div>
+        </div>
+      </section>
+      <section class="chart">
+        <h2>
+          <i data-lucide="activity"></i>Pass analysis<select
+            aria-label="Pass measurement"
+            id="metric"
+          >
+            <option value="5">Elevation (°)</option>
+            <option value="6">Doppler (Hz)</option>
+            <option value="4">Range (km)</option>
+            <option value="9">Margin (dB)</option>
+          </select>
+        </h2>
+        <canvas
+          id="pass"
+          aria-label="Pass over two hours. Click to seek."
+        ></canvas>
+      </section>
+      <section class="chart">
+        <h2>
+          <i data-lucide="audio-lines"></i>Received spectrum<small
+            id="freq"
+          ></small>
+        </h2>
+        <canvas
+          id="spec"
+          aria-label="Received power density versus carrier offset"
+        ></canvas>
+      </section>
+    </main>
+    <dialog>
+      <button id="close" aria-label="Close">×</button>
+      <article></article>
+    </dialog>
+    <input hidden type="file" accept=".json" id="file" />
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>
