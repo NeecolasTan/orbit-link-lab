@@ -1,5 +1,10 @@
 # OrbitLab
 
+> [CAUTION]
+> This is purely vibe oded slop from a single prompt. \
+> I wanted to test the AI's capability on creating something from a single verbose prompt. \
+> The original (slightly redacted) prompt is here: [docs/starting_prompt.md](docs/starting_prompt.md) 
+
 Explore how a satellite pass changes range, Doppler, received spectrum and link margin. This static application runs a Rust engine in a Web Worker. The native CLI runs the same equations. There is no account, telemetry, tile service or application server.
 
 ![OrbitLab showing a pass over California, station diagnostics, elevation and received spectrum](docs/orbitlab.png)
