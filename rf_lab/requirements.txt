@@ -1,0 +1,4 @@
+numpy
+scipy
+matplotlib
+itur==0.5.1

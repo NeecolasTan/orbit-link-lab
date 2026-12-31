@@ -16,6 +16,12 @@ If diameter doubles at fixed frequency, how do boresight gain and loss at the sa
 
 ## Experiment
 
+**[Worked Python solution](../../../rf_lab/antenna.py)** · From the [lab environment](README.md#run-the-solutions), run `python antenna.py`.
+
+Open `output/02_patterns.png` and compare the marked half-power points.
+
+### Walk through the code
+
 1. Implement `antenna.py` with peak gain, beamwidth, pointing loss and linear polarization mismatch. Compute EIRP for 10 dBW, 3 dBi gain and 1 dB feeder loss.
 2. Sweep offsets from −10° to +10° for 0.3, 1 and 3 m dishes at 2.2 GHz. Plot normalized response on polar axes and absolute gain on Cartesian axes. Mark ±β/2 and label extrapolation beyond the main lobe.
 3. Compare linear polarization offsets of 0°, 45° and 90°. Represent ideal orthogonality explicitly as zero coupling.

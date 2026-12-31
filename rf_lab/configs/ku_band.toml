@@ -1,0 +1,15 @@
+frequency_hz = 12e9
+tx_dbw = 10
+tx_gain_dbi = 3
+feed_db = 1
+gain_dbi = 18
+dish_m = 1.0
+extra_db = 2
+antenna_k = 290
+nf_db = 3
+bandwidth_hz = 100000
+bit_rate = 100000
+required_cn_db = 10
+target_ber = 1e-5
+mask_deg = 5
+fade_db = 20

@@ -16,6 +16,12 @@ At fixed elevation and rainfall, which of 2.2 and 20 GHz will usually suffer gre
 
 ## Experiment
 
+**[Worked Python solution](../../../rf_lab/atmosphere.py)** · From the [lab environment](README.md#run-the-solutions), run `python atmosphere.py`.
+
+Inspect `output/05_weather.csv` and `output/05_weather.png`. The sweep fixes range at 400 km to isolate weather. The sky increment uses a 275 K gas and cloud slab. Each 5° row carries a boundary flag. Use `--offline` to skip the maps.
+
+### Walk through the code
+
 1. In `atmosphere.py` call the following example. Record package and recommendation versions. The last tuple entry is combined attenuation.
 
 ```python

@@ -16,6 +16,12 @@ Would moving the cable after a 20 dB gain amplifier change total signal gain? Wo
 
 ## Experiment
 
+**[Worked Python solution](../../../rf_lab/receiver.py)** · From the [lab environment](README.md#run-the-solutions), run `python receiver.py`.
+
+Inspect the noise figures with the first two stages reversed and the last three rows of C/N and Eb/N₀.
+
+### Walk through the code
+
 1. In `receiver.py` model cable, LNA, mixer, filter and receiver as (gain dB, noise figure dB) pairs. Use (−2,2), (20,1), (−6,6), (−2,2), (0,5). Compare swapping the first two.
 2. First test just the cable and LNA. Then add stages. Convert each factor to linear units before applying the [cascade equation](EQUATIONS.md).
 3. Reproduce the baseline independently using G/T and C/N₀. Sweep antenna temperature from 50 to 500 K. Double bandwidth alone, then bit rate alone. Log C/N and Eb/N₀ separately.

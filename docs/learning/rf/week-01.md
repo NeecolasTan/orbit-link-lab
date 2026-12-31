@@ -16,6 +16,12 @@ Two independent noise sources each contribute −100 dBm. What does a power mete
 
 ## Experiment
 
+**[Worked Python solution](../../../rf_lab/units.py)** · From the [lab environment](README.md#run-the-solutions), run `python units.py`.
+
+Check the printed wavelength and noise sum. See [constants.py](../../../rf_lab/constants.py) and [round-trip tests](../../../rf_lab/tests/test_units.py).
+
+### Walk through the code
+
 1. Put the speed of light and Boltzmann constant in `constants.py`. In `units.py` implement watts ↔ dBm, gain ratio ↔ dB and wavelength in meters. Reject nonpositive arguments to finite logarithms.
 2. Tabulate 1.57542, 2.2, 12 and 30 GHz. Express each wavelength in centimeters.
 3. Add two powers by converting each to watts first. Divide the total by 100,000 Hz to obtain mean spectral density. Write round-trip tests in `tests/test_units.py`.

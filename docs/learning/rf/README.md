@@ -1,18 +1,23 @@
 # RF engineering · 4–5 hours per week
 
-Build a standalone Python link simulator. Start with fixed numbers and generate your own flyby in week 6. Use Python 3.11 or newer in a fresh directory.
+The [RF lab](../../../rf_lab/) contains complete Python solutions for every experiment. Run a script, compare the intermediate values with your calculations, then change one input and rerun it.
+
+## Run the solutions
+
+From the repository root, set up the lab once with Python 3.11 or newer.
 
 ```sh
-mkdir rf_lab
 cd rf_lab
 python3 -m venv .venv
 source .venv/bin/activate
-python -m pip install numpy scipy matplotlib itur
-mkdir tests configs
-python -m pip freeze > requirements.txt
+python -m pip install -r requirements.txt
+python units.py
+python -m unittest discover -s tests
 ```
 
-Use `python -m unittest discover -s tests` for numerical checks. ITU-Rpy 0.5 downloads geographic datasets on first use. Allow network access for the week 5 examples. Reserve the first hour for pencil calculations, two hours for coding and the rest for plots and verification.
+In a new terminal, repeat just `cd rf_lab` and `source .venv/bin/activate`. Each lesson links to its solution and gives the command to run here. The steps describe the calculations already implemented in the script. Use breakpoints to follow the values.
+
+Scripts write PNGs and CSVs to `rf_lab/output/`. Week 5 downloads geographic maps there on first use (about 359 MiB cached). Use `python atmosphere.py --offline` for the London benchmark and rain-rate sweep without maps. The tests also work offline.
 
 ## Baseline downlink
 

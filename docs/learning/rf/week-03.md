@@ -16,6 +16,12 @@ What happens to received power if frequency doubles with fixed gains? What if th
 
 ## Experiment
 
+**[Worked Python solution](../../../rf_lab/link_budget.py)** · From the [lab environment](README.md#run-the-solutions), run `python link_budget.py`.
+
+Compare the printed Friis residual with zero and open `output/03_range.png`.
+
+### Walk through the code
+
 1. Implement `link_budget.py` in SI units. Return named terms for EIRP, free-space loss, isotropic received power, receive gain, other losses and received power.
 2. Compute the same result independently in watts. Compare ranges of 400, 20,200 and 35,786 km. Use these as overhead distances.
 3. In a separate sweep hold altitude at 400 km and vary elevation from 5° to 90°. Use the slant-range equation in [Equations](EQUATIONS.md). Plot power against both distance and elevation.

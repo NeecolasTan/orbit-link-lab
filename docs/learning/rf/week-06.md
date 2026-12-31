@@ -16,6 +16,12 @@ Sketch the spectrogram from −60 to +60 seconds. At what instant is the frequen
 
 ## Experiment
 
+**[Worked Python solution](../../../rf_lab/doppler.py)** · From the [lab environment](README.md#run-the-solutions), run `python doppler.py`.
+
+Open `output/06_doppler.png`. Compare the dashed prediction to the spectrogram ridge.
+
+### Walk through the code
+
 1. In `doppler.py` compare analytic range rate with a centered difference at t ± 0.01 s. Estimate Doppler rate in Hz/s.
 2. For a constant +7338.41 Hz tone, generate 4096 samples at 128 kHz. Use `np.exp(1j * phase)`. Add independent Gaussian I and Q noise with standard deviation 0.1 each. Plot a shifted FFT against `np.fft.fftfreq` with the same shift.
 3. Generate the flyby in 4096-sample blocks using `np.cumsum` on phase increments. Carry phase between blocks. Save one Hann-windowed spectrum per 0.25 s for a spectrogram. Overlay predicted Doppler. For density, divide squared FFT magnitude by sample rate times sum of squared window weights.
