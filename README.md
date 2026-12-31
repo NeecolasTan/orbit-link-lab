@@ -9,6 +9,8 @@ Explore how a satellite pass changes range, Doppler, received spectrum and link 
 
 ![OrbitLab showing a pass over California, station diagnostics, elevation and received spectrum](docs/orbitlab.png)
 
+The [eight-week learning workbooks](docs/learning/README.md) cover RF engineering, orbital mechanics and TypeScript globe rendering. Each track has its own setup, experiments and worked answers.
+
 ## First experiment
 
 1. Start **LEO constellation** with SAT-01. The station is near San Francisco. Open the book beside Link diagnostics to inspect the budget.
