@@ -14,6 +14,10 @@ At 90° inclination what happens to the secular node rate? Which force should st
 
 ## Experiment
 
+**[Worked Python solution](../../../orbit_lab/perturbations.py)** · From the [orbit lab environment](README.md#run-the-solutions), run `python perturbations.py`.
+
+### Walk through the code
+
 1. Use a scratch Python RK4 implementation based on the Rust stages. Propagate the inclined circular case for 86400 s at 10 s steps with central gravity alone.
 2. Repeat adding only J2, then only drag using the fixed density above. Evaluate force at each RK4 stage. Unwrap the node angle and compare slopes fitted over the day.
 3. Repeat at 5 s. Compare the numerical drift in the control run to the physical changes.

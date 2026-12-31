@@ -14,6 +14,10 @@ With the camera at positive Z, which equatorial longitude is closest?
 
 ## Experiment
 
+**[Worked TypeScript solution](../../../frontend_lab/src/globe.ts)** · [Start the viewer](README.md#run-the-solutions) and select lesson 4 or append `?week=4` to its URL.
+
+### Walk through the code
+
 1. Implement the two coordinate conversions in [Architecture](ARCHITECTURE.md). Add station markers at the equator every 90° and at the poles.
 2. Rotate a copy of +X using a Three.js Quaternion and compare with a Matrix4 rotation by the same angle.
 3. Project a marker through the camera. Convert normalized device coordinates into CSS pixels. Hide a surface label on the far hemisphere using the sign of its normal dotted with the orthographic direction toward the camera.

@@ -14,6 +14,10 @@ If each frame adds the same distance, what happens on a 120 Hz display versus a 
 
 ## Experiment
 
+**[Worked TypeScript solution](../../../frontend_lab/src/main.ts)** · [Start the viewer](README.md#run-the-solutions) and select lesson 6 or append `?week=6` to its URL.
+
+### Walk through the code
+
 1. Add play, pause, 1× and 10× controls using requestAnimationFrame timestamps. Use one simulation clock. Reset the wall-clock reference on resume.
 2. Find bounding samples for each ID. Interpolate each component. Stop at the last sample. Seeking while paused must redraw immediately.
 3. Plot altitude against time on a second canvas. Compare a 1 s path with the sparse fixture. Clamp long frame gaps to 250 ms as OrbitLab does.

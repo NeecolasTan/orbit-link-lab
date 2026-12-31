@@ -14,6 +14,10 @@ At 5550 s, should the final Y coordinate be positive or negative? Is the distanc
 
 ## Experiment
 
+**[Worked Python solution](../../../orbit_lab/gravity.py)** · From the [orbit lab environment](README.md#run-the-solutions), run `python gravity.py`.
+
+### Walk through the code
+
 1. Run the [baseline](README.md). Sketch the position and velocity at launch and a quarter orbit later.
 2. In Python compute the circular reference at every recorded time using [Theory](THEORY.md). Plot the distance to the initial point and to the reference separately.
 3. Increase only the Y velocity to 7800 m/s. Repeat and inspect altitude and energy.

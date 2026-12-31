@@ -14,6 +14,10 @@ Why might a spherical Earth appear oval after resizing the browser?
 
 ## Experiment
 
+**[Worked TypeScript solution](../../../frontend_lab/src/globe.ts)** · [Start the viewer](README.md#run-the-solutions) and select lesson 3 or append `?week=3` to its URL.
+
+### Walk through the code
+
 1. Create a scene, WebGLRenderer and OrthographicCamera. Place the camera at (0,0,5), looking at the origin. Add a unit SphereGeometry with MeshBasicMaterial.
 2. Draw a latitude-longitude grid on a 1024 × 512 canvas and use CanvasTexture as the material map. Use different colors for equator and prime meridian.
 3. Add OrbitControls from `three/addons/controls/OrbitControls.js`. Implement reset and a ResizeObserver. Update camera bounds and projection as well as renderer dimensions. Fit the shorter dimension to three world units.

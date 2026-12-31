@@ -10,6 +10,8 @@ The spacecraft passes the initial point by about 5.145 s, so Y is positive by ab
 
 A smooth trajectory can hide phase drift. Expect ratios near 2 for either Euler method, 4 for Verlet and 16 for RK4 in the asymptotic regime. Energy can oscillate even when phase error grows.
 
+The supplied run ends almost exactly one revolution after launch. Semi-implicit Euler’s errors partly cancel there. With 30, 15 and 7.5 s steps its endpoint orders are 2.00 and 2.00, while the maximum position errors across the run give 0.97 and 0.99. Compare both before identifying the method’s order.
+
 For the supplied circular state at 5550 s, the Rust CLI produced position errors of 1.55472 m at 30 s, 0.089264 m at 15 s and 0.005332 m at 7.5 s. The ratios are 17.42 and 16.74. Taking their base-two logarithms gives observed orders of about 4.12 and 4.07.
 
 [Return to exercise](week-02.md)

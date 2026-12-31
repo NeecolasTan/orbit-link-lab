@@ -14,6 +14,10 @@ Which test would catch an orbit with correct energy but an incorrect initial pha
 
 ## Experiment
 
+**[Worked Python solution](../../../orbit_lab/propagator.py)** · From the [orbit lab environment](README.md#run-the-solutions), run `python propagator.py`.
+
+### Walk through the code
+
 1. Implement the [analytic ellipse](THEORY.md) independently of the force integrator. Compare equal-time positions for the equatorial 7800 m/s case.
 2. Collect baseline, inclined, perturbed and transfer results. Save configuration, CSV, error table and plots per run.
 3. Generate one report with residuals versus time, ground track and station intervals. Inject a one-sample time shift into a copy and identify which tests catch it.

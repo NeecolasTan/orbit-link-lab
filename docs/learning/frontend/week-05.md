@@ -14,6 +14,10 @@ Could a circle constructed from a single position and velocity describe a comple
 
 ## Experiment
 
+**[Worked TypeScript solution](../../../frontend_lab/src/globe.ts)** · [Start the viewer](README.md#run-the-solutions) and select lesson 5 or append `?week=5` to its URL.
+
+### Walk through the code
+
 1. Generate both synthetic paths from [Architecture](ARCHITECTURE.md) at 1 s intervals. Convert to scene coordinates and construct a BufferGeometry for each path. Use Line and LineBasicMaterial.
 2. Add separate markers, highlight the selected path and draw an optional surface trace from normalized copies of its points.
 3. Change one synthetic radius by a periodic ±100 km. Compare the sampled path with a constant-radius ring. Dispose of replaced geometries and materials.

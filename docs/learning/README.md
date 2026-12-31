@@ -17,7 +17,7 @@ Pick any column. Each track starts with its own inputs and ends in a working pro
 
 Open the column heading for setup. Each week, write a prediction before running the experiment. Keep a lab log with inputs, units, predicted result, observed result and an explanation of the difference. Use the debugger before opening the worked answer. Finish by changing one input and explaining the result without looking at the code.
 
-Use [OrbitLab's code guide](../code-guide.md) to navigate the app and [engineering notes](../engineering.md) to check its assumptions. The exercises build separate learning projects. The linked source is your reference implementation.
+Every lesson includes a runnable solution. Start with the [RF scripts](rf/README.md#run-the-solutions), [orbit experiments](orbits/README.md#run-the-solutions) or [interactive globe](frontend/README.md#run-the-solutions). Use [OrbitLab's code guide](../code-guide.md) to navigate the original app and [engineering notes](../engineering.md) to check its assumptions.
 
 ## Finish line
 

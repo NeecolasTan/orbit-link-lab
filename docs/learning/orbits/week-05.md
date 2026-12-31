@@ -14,6 +14,10 @@ What happens to contact duration when the mask increases from 5° to 15°?
 
 ## Experiment
 
+**[Worked Python solution](../../../orbit_lab/ground_tracks.py)** · From the [orbit lab environment](README.md#run-the-solutions), run `python ground_tracks.py`.
+
+### Walk through the code
+
 1. Compute ground coordinates and elevation with [Theory](THEORY.md). Plot longitude against latitude, breaking lines at jumps greater than 180°.
 2. Find transitions through both masks. Interpolate between adjacent elevation samples to estimate acquisition and loss times. Handle passes already open at the first or last row.
 3. Repeat with the circular velocity [0, 4617.485133, 6127.609735] m/s. Compare maximum latitude and station access.

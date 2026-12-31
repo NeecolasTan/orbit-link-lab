@@ -14,6 +14,10 @@ Which work happens once on page load and which work repeats when the slider move
 
 ## Experiment
 
+**[Worked TypeScript solution](../../../frontend_lab/src/main.ts)** · [Start the viewer](README.md#run-the-solutions) and select lesson 2 or append `?week=2` to its URL.
+
+### Walk through the code
+
 1. Open Network in browser developer tools and reload. Find the HTML and main module responses. Compare the returned JavaScript with your TypeScript source.
 2. Add a labeled range input (0–120 s), a time readout and a satellite selector. Keep time and ID in one state object. Update the DOM from a single render function.
 3. Add a breakpoint in the input handler. Move the slider with arrow keys. Run `npm run build` and inspect the generated entry script in dist.

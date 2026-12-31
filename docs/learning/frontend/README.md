@@ -1,17 +1,22 @@
 # TypeScript globe · 2–3 hours per week
 
-Build a standalone viewer in a fresh directory with Node 22.12+, npm and a WebGL 2 browser. Use the synthetic [telemetry fixture](ARCHITECTURE.md). No Rust build or orbit calculations are required.
+One [standalone Vite project](../../../frontend_lab/) contains all eight worked examples. It includes a [sample CSV](../../../frontend_lab/public/demo.csv), synthetic paths and a locally rendered world atlas.
+
+## Run the solutions
+
+Use Node 22.12+, npm and a WebGL 2 browser. From the repository root run
 
 ```sh
-npm create vite@7 globe-lab -- --template vanilla-ts
-cd globe-lab
-npm install
-npm install three@0.188.0
-npm install -D @types/three@0.188.0
+cd frontend_lab
+npm ci
 npm run dev
 ```
 
-Open the URL Vite prints. Replace the template demo in your own project as you work. Spend the first 30 minutes tracing the linked OrbitLab functions and the rest building one feature at a time.
+Open the URL Vite prints. The default is the finished viewer. Use the lesson selector to move between examples or add `?week=1` for the parser. Each lesson links to its main implementation. The [entry point](../../../frontend_lab/src/main.ts) connects the controls to the [data model](../../../frontend_lab/src/telemetry.ts) and [renderer](../../../frontend_lab/src/globe.ts).
+
+Use the synthetic demo for smooth motion. The sample CSV deliberately spans 90° per interval, so linear interpolation can put the marker inside Earth between observations. Seek to 0, 30, 60, 90 or 120 seconds to inspect exact samples. Week 7 uses browser WebAssembly memory to demonstrate overwriting a shared buffer with synthetic values. OrbitLab's Rust worker is the comparison implementation.
+
+Run `npm test` from this folder to build and check all eight lessons in a temporary local preview. The [browser checks](../../../frontend_lab/verify.mjs) find common Linux Chrome and Chromium paths. Set `CHROME_PATH` to your browser executable for other locations.
 
 ## Sessions
 

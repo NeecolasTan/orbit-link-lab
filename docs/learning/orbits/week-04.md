@@ -14,6 +14,10 @@ What velocity should an Earth-fixed station have in each frame?
 
 ## Experiment
 
+**[Worked Python solution](../../../orbit_lab/coordinates.py)** · From the [orbit lab environment](README.md#run-the-solutions), run `python coordinates.py`.
+
+### Walk through the code
+
 1. Reset the baseline. In Python rotate each position by −ωt with aligned axes at t = 0. Apply the velocity correction in [Theory](THEORY.md).
 2. Rotate a point on the equator with Earth in the inertial frame. Transform it back and inspect its velocity.
 3. Compare Earth-fixed velocity with centered position differences. Halve the step and record the residual.

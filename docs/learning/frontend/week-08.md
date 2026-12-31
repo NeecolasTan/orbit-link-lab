@@ -14,6 +14,10 @@ What should happen to the current view if the last row of an imported file is ma
 
 ## Experiment
 
+**[Worked TypeScript solution](../../../frontend_lab/src/main.ts)** · [Start the viewer](README.md#run-the-solutions) and select lesson 8 or append `?week=8` to its URL.
+
+### Walk through the code
+
 1. Add a file input. Read with File.text(), parse the entire candidate and validate before replacing the active dataset. Keep the synthetic demo available.
 2. Connect station markers, selected path, camera reset, play, pause, speed, seek and altitude chart. Display units and row-specific import errors. Reuse geometries during playback.
 3. Complete [Verification](VERIFICATION.md). Build and preview the production bundle. Capture one screenshot and trace one row from file to marker in your own words.

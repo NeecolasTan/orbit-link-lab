@@ -14,6 +14,10 @@ How can you change inclination without changing energy?
 
 ## Experiment
 
+**[Worked Python solution](../../../orbit_lab/orbital_elements.py)** · From the [orbit lab environment](README.md#run-the-solutions), run `python orbital_elements.py`.
+
+### Walk through the code
+
 1. Use the 7800 m/s case. Recover semimajor axis, eccentricity, inclination, ascending node, argument of periapsis and true anomaly using [Theory](THEORY.md).
 2. Rotate the velocity to [0, 7800 cos(53°), 7800 sin(53°)] m/s. Enter evaluated numbers in TOML. Compare the elements.
 3. Repeat with circular speed. Label undefined angles and report argument of latitude or true longitude where appropriate.

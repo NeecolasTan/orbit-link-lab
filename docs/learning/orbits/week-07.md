@@ -14,6 +14,10 @@ At arrival will the spacecraft be faster or slower than local circular speed?
 
 ## Experiment
 
+**[Worked Python solution](../../../orbit_lab/maneuvers.py)** · From the [orbit lab environment](README.md#run-the-solutions), run `python maneuvers.py`.
+
+### Walk through the code
+
 1. Restore two-body gravity. Calculate both burns using [Theory](THEORY.md).
 2. Add the first impulse along velocity. Split the final integration step to stop exactly at the transfer half-period. Apply the second impulse along the new velocity.
 3. Coast one target period. Plot altitude and energy, marking both burns. Compare the total with a 10° plane change at the original circular speed.

@@ -14,6 +14,10 @@ What happens if a second Rust call overwrites a buffer before the first result h
 
 ## Experiment
 
+**[Worked TypeScript solution](../../../frontend_lab/src/worker.ts)** · [Start the viewer](README.md#run-the-solutions) and select lesson 7 or append `?week=7` to its URL.
+
+### Walk through the code
+
 1. Move synthetic path generation into a module worker created with `new Worker(new URL("./worker.ts", import.meta.url), { type: "module" })`. Send a version, ID and spacing. Return typed samples.
 2. Delay one reply by 300 ms with setTimeout to force stale data. Ignore earlier versions and display worker errors.
 3. Run this standalone browser console example to model Rust’s reused memory. Predict both outputs first.

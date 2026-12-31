@@ -14,6 +14,10 @@ Will a TypeScript annotation reject a CSV field containing the text “unknown�
 
 ## Experiment
 
+**[Worked TypeScript solution](../../../frontend_lab/src/telemetry.ts)** · [Start the viewer](README.md#run-the-solutions) and select lesson 1 or append `?week=1` to its URL.
+
+### Walk through the code
+
 1. Define `type Sample = { timeS: number; id: string; positionKm: XYZ }`. Create two entries from the [fixture](ARCHITECTURE.md). Use map to compute altitude and filter by satellite ID.
 2. Remove a coordinate and run `npx tsc --noEmit`. Restore it. Write a parser that checks for missing fields, blanks and nonfinite numbers.
 3. Print valid samples with `console.table` and report the row number for malformed input.

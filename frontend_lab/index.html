@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Globe lab · OrbitLab</title>
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <header>
+      <strong>OrbitLab <span>/ Globe lab</span></strong
+      ><label
+        >Lesson
+        <select id="week"></select
+      ></label>
+    </header>
+    <main>
+      <h1></h1>
+      <div class="layout">
+        <section>
+          <div id="space">
+            <div id="stage"></div>
+            <button id="reset">Reset camera</button>
+          </div>
+          <div id="data">
+            <label for="source">Earth-fixed telemetry · km</label>
+            <textarea spellcheck="false" id="source"></textarea>
+            <button id="parse">Read rows</button>
+          </div>
+          <div class="bar" id="timeline">
+            <button id="play">Play</button>
+            <label>Time <output id="time"></output></label>
+            <input
+              aria-label="Seek time"
+              type="range"
+              id="seek"
+              min="0"
+              max="120"
+              step="any"
+              value="0"
+            />
+            <select aria-label="Playback speed" id="speed">
+              <option value="1">1×</option>
+              <option value="10">10×</option>
+            </select>
+          </div>
+        </section>
+        <aside>
+          <label id="selection"
+            >Satellite
+            <select id="sat"></select
+          ></label>
+          <div id="readout">
+            <label>Altitude</label>
+            <p><strong id="height"></strong> km</p>
+            <label>Earth-fixed XYZ · km</label>
+            <p id="position"></p>
+          </div>
+          <div id="chart">
+            <label>Altitude over time · km</label
+            ><canvas width="600" height="210" id="graph"></canvas>
+          </div>
+          <div id="coordinates">
+            <label>Earth-fixed basis</label>
+            <p id="basis"></p>
+          </div>
+          <div id="paths">
+            <label><input type="checkbox" id="trace" /> Surface trace</label>
+            <label id="variation"
+              ><input type="checkbox" id="vary" /> Vary radius ±100 km</label
+            >
+          </div>
+          <div id="memory">
+            <label>Worker · WebAssembly memory</label>
+            <p id="snapshot"></p>
+          </div>
+          <div id="imports">
+            <label for="file">Import telemetry CSV</label>
+            <input type="file" id="file" accept=".csv" />
+            <div class="bar">
+              <button id="demo">Restore demo</button
+              ><a href="./demo.csv" download>Sample CSV</a>
+            </div>
+          </div>
+          <div id="parsed"></div>
+          <p role="status" id="status"></p>
+        </aside>
+      </div>
+      <footer>
+        <a id="back">Previous lesson</a><a id="next">Next lesson</a>
+      </footer>
+    </main>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>

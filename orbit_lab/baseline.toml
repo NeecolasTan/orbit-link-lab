@@ -1,0 +1,8 @@
+[simulation]
+model = "orbit"
+duration_s = 5550.0
+timestep_s = 10.0
+
+[initial_conditions]
+position_m = [6771000.0, 0.0, 0.0]
+velocity_m_s = [0.0, 7672.598648385013, 0.0]
